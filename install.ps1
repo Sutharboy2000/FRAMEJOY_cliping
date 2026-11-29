@@ -58,7 +58,7 @@ try { Start-Transcript -Path $log -Append | Out-Null } catch {}
 
 Write-Host ""
 Write-Host "  FRAMEJOY_CLIPING SETUP" -ForegroundColor Magenta
-Write-Host "  Paste a link, get captioned 9:16 clips. Free, local, open-source. By Ajay K Meena"
+Write-Host "  Paste a link, get captioned 9:16 clips. Free, local, open-source. By shyam1086"
 Write-Host "  Install folder: $InstallDir"
 
 try {

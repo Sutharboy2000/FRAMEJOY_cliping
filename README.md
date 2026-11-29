@@ -4,11 +4,9 @@
 
 FRAMEJOY_CLIPING turns long YouTube / Twitch / Kick videos (or your own MP4) into vertical, captioned clips with a title and hook for each. Everything runs on your machine: no account, no subscription, no upload.
 
-[![Star on GitHub](https://img.shields.io/github/stars/iamajmeena/framejoy_cliping?style=for-the-badge&logo=github&label=Star%20on%20GitHub)](https://github.com/Sutharboy2000/FRAMEJOY_cliping) [![Instagram](https://img.shields.io/badge/Follow-%40iamajmeena-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/iamajmeena/)
+[![Star on GitHub](https://img.shields.io/github/stars/Sutharboy2000/FRAMEJOY_cliping?style=for-the-badge&logo=github&label=Star%20on%20GitHub)](https://github.com/Sutharboy2000/FRAMEJOY_cliping) [![Instagram](https://img.shields.io/badge/Follow-%40shyam1086-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/shyam1086/) [![Instagram Gaming](https://img.shields.io/badge/Instagram-official__insane__gamers-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/official_insane_gamers/) [![YouTube](https://img.shields.io/badge/YouTube-official__insane__gamer-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@official_insane_gamer?si=ml7EtjD-FszJqx6L) [![Facebook](https://img.shields.io/badge/Facebook-Follow-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/share/1FQ8scUFWu/?mibextid=wwXIfr)
 
-🌐 **Website with one-click Windows setup:** <https://iamajmeena.github.io/framejoy_cliping/>
-
-**Made by [Ajay K Meena](https://www.instagram.com/iamajmeena/)** (Director, DOP, colorist, DaVinci Resolve educator, Jaipur). If FRAMEJOY_CLIPING saves you time, please ⭐ star the repo and follow [@iamajmeena](https://www.instagram.com/iamajmeena/) on Instagram.
+**Made by [@shyam1086](https://www.instagram.com/shyam1086/)**. If FRAMEJOY_CLIPING saves you time, please ⭐ star the repo and follow [@shyam1086](https://www.instagram.com/shyam1086/), [Instagram (@official_insane_gamers)](https://www.instagram.com/official_insane_gamers/), [YouTube](https://youtube.com/@official_insane_gamer?si=ml7EtjD-FszJqx6L), and [Facebook](https://www.facebook.com/share/1FQ8scUFWu/?mibextid=wwXIfr).
 
 ![demo](docs/demo.gif)
 
@@ -90,7 +88,7 @@ Run the portable regression tests with `python -m unittest discover -s tests -v`
 
 ## Install
 
-**Easiest (Windows):** download [`FRAMEJOY_CLIPING-Setup.bat`](https://github.com/Sutharboy2000/FRAMEJOY_cliping/releases/latest/download/FRAMEJOY_CLIPING-Setup.bat) from the [website](https://iamajmeena.github.io/framejoy_cliping/) or the Releases page and double-click it. It checks your PC, installs Python and FFmpeg if missing, installs FRAMEJOY_CLIPING into `%LOCALAPPDATA%\FRAMEJOY_CLIPING`, creates a Desktop shortcut and opens the app. Mac/Linux: `install.sh` (new, not yet tested on a real Mac). Or follow the steps below.
+**Easiest (Windows):** download [`FRAMEJOY_CLIPING-Setup.bat`](https://github.com/Sutharboy2000/FRAMEJOY_cliping/releases/latest/download/FRAMEJOY_CLIPING-Setup.bat) from the [website](https://sutharboy2000.github.io/FRAMEJOY_cliping/) or the Releases page and double-click it. It checks your PC, installs Python and FFmpeg if missing, installs FRAMEJOY_CLIPING into `%LOCALAPPDATA%\FRAMEJOY_CLIPING`, creates a Desktop shortcut and opens the app. Mac/Linux: `install.sh` (new, not yet tested on a real Mac). Or follow the steps below.
 
 Requirements: Python 3.10+, FFmpeg on PATH. Optional but recommended: [Ollama](https://ollama.com) with `ollama pull llama3.2:3b` for AI titles, hooks and scores (without it clips are picked by the audio/motion score), and an NVIDIA GPU for NVENC and faster-whisper.
 
@@ -199,7 +197,7 @@ The **Find my facecam** chip (or "find it automatically when I press Make clips"
 
 ## Support
 
-FRAMEJOY_CLIPING is free. If it saves you time you can ⭐ star the repo, follow [@iamajmeena](https://www.instagram.com/iamajmeena/), or optionally donate via Razorpay (UPI / cards): <https://rzp.io/rzp/JN41CpW>. The app also has a ♥ Donate button. Nothing is ever locked behind a donation.
+FRAMEJOY_CLIPING is free and open-source. If it saves you time you can ⭐ star the repo and follow [@shyam1086](https://www.instagram.com/shyam1086/) on Instagram, plus [Instagram (@official_insane_gamers)](https://www.instagram.com/official_insane_gamers/), [YouTube](https://youtube.com/@official_insane_gamer?si=ml7EtjD-FszJqx6L), and [Facebook](https://www.facebook.com/share/1FQ8scUFWu/?mibextid=wwXIfr).
 
 ## Credits and inspiration
 
