@@ -4,7 +4,7 @@
 
 FRAMEJOY_CLIPING turns long YouTube / Twitch / Kick videos (or your own MP4) into vertical, captioned clips with a title and hook for each. Everything runs on your machine: no account, no subscription, no upload.
 
-[![Star on GitHub](https://img.shields.io/github/stars/iamajmeena/framejoy_cliping?style=for-the-badge&logo=github&label=Star%20on%20GitHub)](https://github.com/iamajmeena/framejoy_cliping) [![Instagram](https://img.shields.io/badge/Follow-%40iamajmeena-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/iamajmeena/)
+[![Star on GitHub](https://img.shields.io/github/stars/iamajmeena/framejoy_cliping?style=for-the-badge&logo=github&label=Star%20on%20GitHub)](https://github.com/Sutharboy2000/FRAMEJOY_cliping) [![Instagram](https://img.shields.io/badge/Follow-%40iamajmeena-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/iamajmeena/)
 
 🌐 **Website with one-click Windows setup:** <https://iamajmeena.github.io/framejoy_cliping/>
 
@@ -90,12 +90,12 @@ Run the portable regression tests with `python -m unittest discover -s tests -v`
 
 ## Install
 
-**Easiest (Windows):** download [`FRAMEJOY_CLIPING-Setup.bat`](https://github.com/iamajmeena/framejoy_cliping/releases/latest/download/FRAMEJOY_CLIPING-Setup.bat) from the [website](https://iamajmeena.github.io/framejoy_cliping/) or the Releases page and double-click it. It checks your PC, installs Python and FFmpeg if missing, installs FRAMEJOY_CLIPING into `%LOCALAPPDATA%\FRAMEJOY_CLIPING`, creates a Desktop shortcut and opens the app. Mac/Linux: `install.sh` (new, not yet tested on a real Mac). Or follow the steps below.
+**Easiest (Windows):** download [`FRAMEJOY_CLIPING-Setup.bat`](https://github.com/Sutharboy2000/FRAMEJOY_cliping/releases/latest/download/FRAMEJOY_CLIPING-Setup.bat) from the [website](https://iamajmeena.github.io/framejoy_cliping/) or the Releases page and double-click it. It checks your PC, installs Python and FFmpeg if missing, installs FRAMEJOY_CLIPING into `%LOCALAPPDATA%\FRAMEJOY_CLIPING`, creates a Desktop shortcut and opens the app. Mac/Linux: `install.sh` (new, not yet tested on a real Mac). Or follow the steps below.
 
 Requirements: Python 3.10+, FFmpeg on PATH. Optional but recommended: [Ollama](https://ollama.com) with `ollama pull llama3.2:3b` for AI titles, hooks and scores (without it clips are picked by the audio/motion score), and an NVIDIA GPU for NVENC and faster-whisper.
 
 ```bash
-git clone https://github.com/iamajmeena/framejoy_cliping
+git clone https://github.com/Sutharboy2000/FRAMEJOY_cliping
 cd framejoy_cliping
 # Windows
 ./run.ps1

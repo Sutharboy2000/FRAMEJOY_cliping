@@ -5,7 +5,7 @@
 # Plain text on purpose: you can read every line before you run it.
 param(
     [string]$InstallDir = (Join-Path $env:LOCALAPPDATA 'FRAMEJOY_CLIPING'),
-    [string]$ZipUrl = 'https://github.com/iamajmeena/framejoy_cliping/archive/refs/heads/main.zip',
+    [string]$ZipUrl = 'https://github.com/Sutharboy2000/FRAMEJOY_cliping/archive/refs/heads/main.zip',
     [string]$SourceDir = '',          # developers: copy the app from a local folder instead of downloading
     [switch]$NoStart,                 # install only, do not start the app
     [switch]$Yes,                     # answer "yes" to the optional questions (GPU libraries, Ollama)
@@ -226,6 +226,6 @@ try {
     Write-Host "  SETUP FAIL HUA" -ForegroundColor Red
     Write-Host "  Wajah: $($_.Exception.Message)" -ForegroundColor Red
     Write-Host "  Log file: $log"
-    Write-Host "  Madad: ye log aur error kisi AI agent (Claude/ChatGPT) ko dikhao, ya GitHub pe issue kholo: github.com/iamajmeena/framejoy_cliping"
+    Write-Host "  Madad: ye log aur error kisi AI agent (Claude/ChatGPT) ko dikhao, ya GitHub pe issue kholo: github.com/Sutharboy2000/FRAMEJOY_cliping"
     exit 1
 }

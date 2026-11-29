@@ -4,7 +4,7 @@
 # Everything goes into ~/FRAMEJOY_CLIPING. Delete that folder to uninstall.
 set -e
 DIR="${FRAMEJOY_CLIPING_DIR:-$HOME/FRAMEJOY_CLIPING}"
-ZIP="${FRAMEJOY_CLIPING_ZIP:-https://github.com/iamajmeena/framejoy_cliping/archive/refs/heads/main.zip}"
+ZIP="${FRAMEJOY_CLIPING_ZIP:-https://github.com/Sutharboy2000/FRAMEJOY_cliping/archive/refs/heads/main.zip}"
 say() { printf '\n==> %s\n' "$1"; }
 need() { command -v "$1" >/dev/null 2>&1 || { echo "Missing: $1. $2"; MISSING=1; }; }
 
