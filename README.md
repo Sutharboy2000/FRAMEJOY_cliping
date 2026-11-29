@@ -88,13 +88,13 @@ Run the portable regression tests with `python -m unittest discover -s tests -v`
 
 ## Install
 
-**Easiest (Windows):** download [`FRAMEJOY_CLIPING-Setup.bat`](https://github.com/Sutharboy2000/FRAMEJOY_cliping/releases/latest/download/FRAMEJOY_CLIPING-Setup.bat) from the [website](https://sutharboy2000.github.io/FRAMEJOY_cliping/) or the Releases page and double-click it. It checks your PC, installs Python and FFmpeg if missing, installs FRAMEJOY_CLIPING into `%LOCALAPPDATA%\FRAMEJOY_CLIPING`, creates a Desktop shortcut and opens the app. Mac/Linux: `install.sh` (new, not yet tested on a real Mac). Or follow the steps below.
+Clone the repository and run the launcher for your OS (or run `install.sh` on macOS/Linux, or `FRAMEJOY_CLIPING-Setup.bat` on Windows).
 
 Requirements: Python 3.10+, FFmpeg on PATH. Optional but recommended: [Ollama](https://ollama.com) with `ollama pull llama3.2:3b` for AI titles, hooks and scores (without it clips are picked by the audio/motion score), and an NVIDIA GPU for NVENC and faster-whisper.
 
 ```bash
 git clone https://github.com/Sutharboy2000/FRAMEJOY_cliping
-cd framejoy_cliping
+cd FRAMEJOY_cliping
 # Windows
 ./run.ps1
 # Linux / macOS
