@@ -26,8 +26,8 @@ main>header h1{text-shadow:0 4px 30px #ff4ba5aa}
 .preset-row .chip{transition:transform .15s,box-shadow .15s}.preset-row .chip:hover{transform:translateY(-2px);box-shadow:0 0 18px #ff4ba566}
 .panel{box-shadow:0 10px 40px #0007}
 
-.social{display:flex;gap:10px;flex-wrap:wrap}.social a{border-radius:999px;padding:8px 16px;font-weight:700;font-size:13px;text-decoration:none;border:1px solid #ffffff55;color:#fff;background:#0b09128c;backdrop-filter:blur(6px)}
-.social a.gh{background:#fff;color:#0b0912;border-color:#fff}.social a.ig{background:linear-gradient(90deg,#ff4ba5,#ff8a3d);border-color:transparent}.social a:hover{transform:translateY(-2px)}
+.social{display:flex;gap:10px;flex-wrap:wrap}.social a{display:inline-flex;align-items:center;gap:7px;border-radius:999px;padding:8px 16px;font-weight:700;font-size:13px;text-decoration:none;border:1px solid #ffffff55;color:#fff;background:#0b09128c;backdrop-filter:blur(6px)}.social a svg{width:15px;height:15px;flex-shrink:0}
+.social a.gh{background:#fff;color:#0b0912;border-color:#fff}.social a.ig{background:linear-gradient(90deg,#ff4ba5,#ff8a3d);border-color:transparent}.social a.fb{background:#1877f2!important;border-color:transparent!important;color:#fff!important}.social a:hover{transform:translateY(-2px)}
 .star-ask{margin-top:10px;padding:12px 16px;border-radius:12px;background:#1f1829;border:1px solid var(--line)}.star-ask a{color:var(--lime);font-weight:700}
 
 .controls .toggle{display:flex;flex-direction:column;align-items:flex-start;gap:3px;font-size:13px;font-weight:600}
